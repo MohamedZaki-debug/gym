@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./service.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="hero">
+        <header>
+            <nav class="navbar">
+                <div class="logo">SUP<span>FIT</span></div>
+                <ul class="nav-links">
+                    <li><a href="./home.html">HOME</a></li>
+                    <li><a href="./about.html">ABOUT</a></li>
+                    <li><a href="./service.html" class="active">SERVICE</a></li>
+                    <li><a href="./pricing.html">PRICING</a></li>
+                </ul>
+            </nav>
+        </header>
+
+
+        <section class="services-section">
+            <div class="container">
+                <h2 class="section-title">OUR <span>SERVICES</span></h2>
+
+                <div class="contact-box">
+                    <h3>Need Help or <span>Request a Service?</span></h3>
+                    <form id="contactForm">
+                        <div class="input-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <input type="email" id="email" placeholder="Your Gmail" required>
+                        </div>
+                        <textarea id="message" rows="5" placeholder="Tell us about your problem or request..."
+                            required></textarea>
+                        <button type="submit" class="btn-submit">SEND MESSAGE <span>&raquo;</span></button>
+                    </form>
+                    <div id="successMsg" class="success-message">Your message has been sent successfully!</div>
+                </div>
+            </div>
+        </section>
+        <script src="./service.js"></script>
+    </div>
+</body>
+
+</html>

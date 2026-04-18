@@ -1,0 +1,206 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+    /* خط رياضي قوي */
+}
+
+/* الهيدر والقائمة */
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 20px 50px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    display: none;
+    /* مخفي في التصميم الأصلي من الأعلى ويظهر في المنتصف */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    width: 100%;
+    justify-content: flex-end;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ff4d05;
+    /* اللون البرتقالي المختار */
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)),
+        url('./Aesthetic\ gym.jfif');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.page-step {
+    width: 90%;
+    max-width: 1100px;
+    text-align: center;
+    animation: fadeIn 0.5s ease;
+}
+
+span {
+    color: #ff4d05;
+}
+
+h1,
+h2 {
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+}
+
+/* Grid & Cards */
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    background: #111;
+    padding: 40px 20px;
+    border: 1px solid #222;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    position: relative;
+}
+
+.card:hover {
+    border-color: #ff4d05;
+    transform: translateY(-10px);
+}
+
+.card.featured {
+    border: 2px solid #ff4d05;
+    transform: scale(1.05);
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff4d05;
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.price {
+    font-size: 50px;
+    font-weight: bold;
+    color: #ff4d05;
+    margin: 20px 0;
+}
+
+/* Form */
+.form-container {
+    background: #111;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #222;
+    border: 1px solid #333;
+    color: #fff;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #ff4d05;
+}
+
+.btn,
+.btn-confirm {
+    width: 100%;
+    padding: 15px;
+    background: #ff4d05;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-back {
+    background: none;
+    border: none;
+    color: #888;
+    margin-top: 20px;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* Success */
+.check-icon {
+    font-size: 70px;
+    color: #28a745;
+    margin-bottom: 20px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#step2 {
+    display: none;
+}
+
+#step3 {
+    display: none;
+}

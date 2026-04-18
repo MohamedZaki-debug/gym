@@ -1,0 +1,154 @@
+/* About Page Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+    /* خط رياضي قوي */
+}
+
+
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 20px 50px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    display: none;
+    /* مخفي في التصميم الأصلي من الأعلى ويظهر في المنتصف */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    width: 100%;
+    justify-content: flex-end;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ff4d05;
+    /* اللون البرتقالي المختار */
+}
+
+.about-section {
+    padding: 100px 50px;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://img.freepik.com/premium-photo/gym-background_762625-5115.jpg') no-repeat center center/cover;
+    color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 76.9vh;
+}
+
+.about-item {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Reverse order for the second part */
+.about-item.reverse {
+    flex-direction: row-reverse;
+}
+
+.about-image {
+    flex: 1;
+    overflow: hidden;
+    border-left: 5px solid #ff4d05;
+    /* Professional orange accent */
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    filter: grayscale(40%) contrast(110%);
+    /* To match the dark, dramatic theme */
+    transition: 0.5s;
+}
+
+.about-image img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+.about-text {
+    flex: 1;
+    text-align: left;
+    /* Aligned for English text */
+}
+
+.about-text h2 {
+    font-size: 45px;
+    margin-bottom: 3px;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    /* Strong gym font from previous code */
+}
+
+.about-text h2 span {
+    color: #ff4d05;
+}
+
+.about-text p {
+    font-family: 'Roboto', sans-serif;
+    /* Clean font from previous code */
+    line-height: 1.8;
+    font-size: 18px;
+    color: #ccc;
+}
+
+.about-text p span {
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Small Screens Responsiveness */
+@media (max-width: 992px) {
+
+    .about-item,
+    .about-item.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text {
+        text-align: center;
+        /* Center text on mobile */
+    }
+
+    .about-text h2 {
+        font-size: 32px;
+    }
+}

@@ -1,0 +1,139 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Oswald', sans-serif; /* خط رياضي قوي */
+    background-color: #000;
+    color: #fff;
+    overflow: hidden;
+}
+
+/* الهيدر والقائمة */
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 20px 50px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    display: none; /* مخفي في التصميم الأصلي من الأعلى ويظهر في المنتصف */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    width: 100%;
+    justify-content: flex-end;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #ff4d05; /* اللون البرتقالي المختار */
+}
+
+/* قسم الـ Hero */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 100px;
+    letter-spacing: 5px;
+    margin-bottom: 0;
+    line-height: 1;
+}
+
+.hero-content h1 span {
+    color: #ff4d05;
+}
+
+.hero-content p {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+/* الزر */
+.btn-join {
+    display: inline-block;
+    background-color: #ff4d05;
+    color: #fff;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 2px;
+}
+
+.btn-join:hover {
+    background-color: #e04404;
+    transform: scale(1.05);
+}
+
+.btn-join span {
+    margin-left: 10px;
+}
+
+/* نقاط التبديل (Indicators) */
+.indicators {
+    position: absolute;
+    bottom: 30px;
+    display: flex;
+    gap: 10px;
+}
+
+.indicators span {
+    width: 12px;
+    height: 12px;
+    background-color: #fff;
+    display: block;
+}
+
+.indicators span.active {
+    background-color: #ff4d05;
+}
+
+/* استجابة الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 60px; }
+    .hero-content p { font-size: 20px; }
+    .nav-links { display: none; } /* يفضل استبدالها بقائمة جوال */
+}

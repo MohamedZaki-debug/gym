@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUP-FIT</title>
+    <link rel="stylesheet" href="./member.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">SUP<span>FIT</span></div>
+            <ul class="nav-links">
+                <li><a href="./home.html">HOME</a></li>
+                <li><a href="./about.html">ABOUT</a></li>
+                <li><a href="./service.html">SERVICE</a></li>
+                <li><a href="./pricing.html">PRICING</a></li>
+                <li><a href="./member.html" class="active">MEMBER</a></li>
+                <li><a href="./nu">NUTRITION</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="trainers-hub">
+        <div class="header-container">
+            <span class="sub-title">EXPERT STAFF</span>
+            <h2 class="main-title">ELITE <span>TRAINERS</span></h2>
+        </div>
+
+        <div class="trainers-grid">
+            <div class="trainer-box"
+                onclick="openDetails('Captain Zaki', 'Master of Physics & Bodybuilding', 'Specialized in biomechanics, muscle hypertrophy, and personalized nutrition plans.', 'https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=687')">
+                <div class="image-wrapper">
+                    <img src="" alt="Trainer">
+                    <div class="social-links">
+                        <span>IG</span><span>TW</span><span>FB</span>
+                    </div>
+                </div>
+                <div class="info-overlay">
+                    <h3>Captain Zaki</h3>
+                    <p>Strength & Conditioning</p>
+                </div>
+            </div>
+
+            <div class="trainer-box"
+                onclick="openDetails('Captain Sarah', 'Yoga & Wellness Expert', 'Focuses on flexibility, mental health, and posture correction.')">
+                <div class="image-wrapper">
+                    <img src="" alt="Trainer">
+                    <div class="social-links">
+                        <span>IG</span><span>TW</span><span>FB</span>
+                    </div>
+                </div>
+                <div class="info-overlay">
+                    <h3>Captain Sarah</h3>
+                    <p>Yoga Specialist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="proModal" class="pro-modal">
+        <div class="modal-glass">
+            <span class="close-btn" onclick="closeProModal()">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-img-side">
+                    <img id="modalImg" src="" alt="">
+                </div>
+                <div class="modal-text-side">
+                    <h2 id="modalTitle"></h2>
+                    <h4 id="modalSub" class="highlight"></h4>
+                    <p id="modalDesc"></p>
+                    <div class="action-area">
+                        <button class="primary-btn" onclick="location.href='registration.html'">BOOK
+                            APPOINTMENT</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./member.js"></script>
+</body>
+
+</html>

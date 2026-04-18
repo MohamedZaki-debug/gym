@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupFit</title>
+    <link rel="stylesheet" href="./pricing.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">SUP<span>FIT</span></div>
+            <ul class="nav-links">
+                <li><a href="./home.html">HOME</a></li>
+                <li><a href="./about.html">ABOUT</a></li>
+                <li><a href="./service.html">SERVICE</a></li>
+                <li><a href="./pricing.html" class="active">PRICING</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+
+    <body>
+
+        <div id="step1" class="page-step">
+            <h1 class="main-title">CHOOSE YOUR <span>PLAN</span></h1>
+            <div class="pricing-container">
+                <div class="card" onclick="nextStep('Monthly Plan')">
+                    <h3>1 MONTH</h3>
+                    <div class="price">$50</div>
+                    <p>Essential Training & Nutrition</p>
+                    <button class="btn">SELECT</button>
+                </div>
+                <div class="card featured" onclick="nextStep('3-Month Plan')">
+                    <div class="badge">BEST VALUE</div>
+                    <h3>3 MONTHS</h3>
+                    <div class="price">$130</div>
+                    <p>Pro Coaching & 24/7 Support</p>
+                    <button class="btn">SELECT</button>
+                </div>
+                <div class="card" onclick="nextStep('Yearly Plan')">
+                    <h3>1 YEAR</h3>
+                    <div class="price">$400</div>
+                    <p>Full VIP Transformation</p>
+                    <button class="btn">SELECT</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="step2" class="page-step">
+            <div class="form-container">
+                <h2>COMPLETE <span>BOOKING</span></h2>
+                <p id="plan-info" class="selected-text"></p>
+                <form id="regForm">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="tel" id="phone" placeholder="WhatsApp Number" required>
+                    <input type="email" id="email" placeholder="Gmail Address" required>
+                    <button type="submit" class="btn-confirm">CONFIRM NOW</button>
+                </form>
+                <button class="btn-back" onclick="prevStep()">← Change Plan</button>
+            </div>
+        </div>
+
+        <div id="step3" class="page-step">
+            <div class="success-message">
+                <div class="check-icon">✔</div>
+                <h2>SUCCESSFULLY <span>REGISTERED!</span></h2>
+                <p>We received your details. We will contact you shortly.</p>
+                <button class="btn" onclick="location.reload()">BACK TO HOME</button>
+            </div>
+        </div>
+        <script src="./pricing.js"></script>
+    </body>
+
+</html>
